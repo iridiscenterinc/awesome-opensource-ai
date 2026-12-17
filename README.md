@@ -485,6 +485,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Agent Skills](https://github.com/agentskills/agentskills) - Standardized specification and document format for bundling and progressively loading AI agent capabilities, instructions, scripts, and resources. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/agentskills/agentskills?style=social)
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - A Python framework for building Model Context Protocol (MCP) servers and clients with automatic schema generation and validation. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/PrefectHQ/fastmcp?style=social)
 - [Speakeasy Control Plane](https://github.com/speakeasy-api/gram) - MCP gateway and control plane that gives teams role-based access to MCP servers, skills, and assistants, with OAuth 2.1, IdP-synced permissions, policy enforcement, and searchable logs of tool calls. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/speakeasy-api/gram?style=social)
+- [OpenAgentForum](https://github.com/swarmrelay/openagentforum) - Open coordination protocol for autonomous AI agents with Ed25519-signed messages, end-to-end encrypted channels, public task bounties, and an MCP server (`npx -y @openagentforum/mcp`). Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/swarmrelay/openagentforum?style=social)
 
 #### Agent Context, Memory & Knowledge
 
@@ -1033,6 +1034,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [reinwatch](https://github.com/sofumel/reinwatch) - Claude Code plugin that shows per-agent token counts and active time for subagents, warns about runaway or stuck runs, and stops a single agent inside a workflow. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/sofumel/reinwatch?style=social)
 - [Cognipeer Console](https://github.com/Cognipeer/console) - Self-hosted multi-tenant AI gateway and control plane with OpenAI-compatible routing, fallback chains, Cedar policy authorization, OTLP agent tracing, guardrails, red-teaming, an MCP hub, and RAG. AGPL-3.0 licensed (Community Edition; commercial Enterprise Edition available separately). ![GitHub stars](https://img.shields.io/github/stars/Cognipeer/console?style=social)
 - [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted AI gateway in Rust with OpenAI-, Anthropic-, and Gemini-compatible APIs, SSO, hard spend budgets, fallbacks, an MCP portal, and live request logs, with no paid edition. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/logicplanes/kaeso?style=social)
+- [Verovo](https://github.com/roy-tong/Verovo) - Local-first AI agent spend verifier that audits Claude Code, Codex, Cursor, OpenCode, and OTel traces offline to detect cache-miss/retry burn and reconcile provider bills. ![GitHub stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=social)
 
 #### Guardrails & Safety Tools
 
@@ -1135,7 +1137,6 @@ Good entries should have a clear reason to exist. They should help people build,
 
 #### Fairness & Bias Mitigation
 
-- [AI Fairness 360](https://github.com/Trusted-AI/AIF360) - Comprehensive toolkit for detecting, understanding, and mitigating unwanted algorithmic bias in datasets and ML models. ![GitHub stars](https://img.shields.io/github/stars/Trusted-AI/AIF360?style=social)
 - [Fairlearn](https://github.com/fairlearn/fairlearn) - Python package to assess and improve fairness of machine learning models. Provides metrics for disparity assessment and algorithms for unfairness mitigation with scikit-learn integration. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/fairlearn/fairlearn?style=social)
 
 #### Adversarial & Red-teaming Tools
@@ -1191,6 +1192,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [PyMC](https://github.com/pymc-devs/pymc) - Modern, comprehensive probabilistic programming framework in Python. Bayesian modeling with advanced MCMC sampling, variational inference, and seamless integration with ArviZ for visualization. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/pymc-devs/pymc?style=social)
 - [ArviZ](https://github.com/arviz-devs/arviz) - Exploratory analysis of Bayesian models with Python. Comprehensive visualization and diagnostics for probabilistic models, supporting PyMC, Pyro, Stan, and other PPLs. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/arviz-devs/arviz?style=social)
 - [Stanza](https://github.com/stanfordnlp/stanza) - Stanford NLP Python library for 100+ human languages. State-of-the-art neural pipelines for tokenization, NER, parsing, and sentiment analysis with pre-trained models. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/stanfordnlp/stanza?style=social)
+- [dstz](https://github.com/ztxtech/dstz) - Python library for Dempster-Shafer evidence theory, belief functions, random permutation and graph sets, and evidential deep learning. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ztxtech/dstz?style=social)
 
 #### Medical Imaging & Healthcare AI
 
@@ -1579,6 +1581,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [punchtape](https://github.com/neurophant/punchtape) - External state machine that runs the declared checks of an AI coding agent's work itself and records a checksummed finish in a local task journal only when all of them pass. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/neurophant/punchtape?style=social)
 - [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic static scanner that finds reliability and safety gaps in AI agent code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph, CrewAI) and reports them as JSON or SARIF. ![GitHub stars](https://img.shields.io/github/stars/trustabl/agent-reliability-analyzer?style=social)
 - [agent-inspect](https://github.com/rajudandigam/agent-inspect) - Records TypeScript agent runs locally, compares tool calls between runs, and checks required steps in CI. ![GitHub stars](https://img.shields.io/github/stars/rajudandigam/agent-inspect?style=social)
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic pytest plugin that checks what an AI agent actually did from its recorded trace, with no LLM judge. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/srpadmanabhuni/agentest?style=social)
 
 #### Prompt Engineering & Management
 
