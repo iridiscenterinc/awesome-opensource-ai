@@ -289,6 +289,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [llmash](https://github.com/omgitsbase/llmash) - Ollama-compatible LLM server on a llama.cpp fork, tuned for speculative decoding on NVIDIA GPUs. Keeps Ollama's commands, API and model store, drafts with the model's own MTP head, and can uncensor a model with a control vector applied at load. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/omgitsbase/llmash?style=social)
 - [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - Custom Swift and Metal inference engine that runs Gemma 4 26B-A4B in about 2 GB of RAM on Apple Silicon Macs (including 8 GB models) via SSD weight streaming, with a native Mac app, CLI, and OpenAI-compatible local server. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/drumih/turbo-fieldfare?style=social)
 - [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) - MLX-based inference server for Apple Silicon with OpenAI- and Anthropic-compatible APIs, continuous batching, prompt caching, and tool-call and reasoning parsers for coding agents, plus a CLI and native macOS app. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/raullenchai/Rapid-MLX?style=social)
+- [Locals](https://github.com/Generated-Computers/Locals) - MLX inference server for running many agents at once on Apple Silicon, with Metal kernels built for small batches, tool calls constrained by a grammar on the GPU, and OpenAI-, Anthropic-, and Ollama-compatible APIs. ![GitHub stars](https://img.shields.io/github/stars/Generated-Computers/Locals?style=social)
 
 #### High-performance Serving & API Servers
 
@@ -407,6 +408,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Cognipeer Agent SDK](https://github.com/Cognipeer/agent-sdk) - Message-first TypeScript agent runtime with planning, sub-agents, human-in-the-loop tool approvals, MCP tools, and OpenTelemetry tracing, calling OpenAI, Anthropic, Azure, Bedrock, Vertex, and OpenAI-compatible providers directly without LangChain. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Cognipeer/agent-sdk?style=social)
 - [Ailoy](https://github.com/brekkylab/ailoy) - Agent SDK for Python, Node.js and Rust that runs each agent's commands and file tools inside its own Linux microVM, with optional host GPU access through Vulkan. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/brekkylab/ailoy?style=social)
 - [Extremely Autonomous Agents](https://github.com/maxkxd/extremely-autonomous-agents) - Self-hosted AI agent platform with scheduled agents, tools and human approval. ![GitHub stars](https://img.shields.io/github/stars/maxkxd/extremely-autonomous-agents?style=social)
+- [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - Local-first, open-source AI agent platform built with Rust and Tauri, with desktop automation, multi-agent workflows and permission controls; works with local or cloud LLMs. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/emreocell/Praxi-Bot?style=social)
 
 #### Multi-Agent Orchestration
 
