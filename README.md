@@ -384,7 +384,6 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Hermes Agent (NousResearch)](https://github.com/NousResearch/hermes-agent) - The agent that grows with you. Autonomous server-side agent with persistent memory that learns and improves over time. ![GitHub stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=social)
 - [Strands Agents](https://github.com/strands-agents/sdk-python) - Model-driven approach to building AI agents in just a few lines of code. Multi-agent systems, autonomous agents, and streaming support with built-in MCP. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/strands-agents/sdk-python?style=social)
 - [Agno](https://github.com/agno-agi/agno) - Build, run, and manage agentic software at scale. High-performance framework for multi-agent systems with memory, knowledge, and tools. ![GitHub stars](https://img.shields.io/github/stars/agno-agi/agno?style=social)
-- [Upsonic](https://github.com/Upsonic/Upsonic) - Agent framework for fintech and banking with built-in MCP support, guardrails, and tool server architecture. ![GitHub stars](https://img.shields.io/github/stars/Upsonic/Upsonic?style=social)
 - [VoltAgent](https://github.com/VoltAgent/voltagent) - TypeScript-first AI agent engineering platform with memory, RAG, workflows, MCP integration, and voice support. ![GitHub stars](https://img.shields.io/github/stars/VoltAgent/voltagent?style=social)
 - [PocketFlow](https://github.com/The-Pocket/PocketFlow) - 100-line minimalist LLM framework for building agent workflows. Lightweight, extensible architecture for tool use and autonomous task execution. ![GitHub stars](https://img.shields.io/github/stars/The-Pocket/PocketFlow?style=social)
 - [Agent Development Kit (Google)](https://github.com/google/adk-python) - Code-first Python toolkit for building sophisticated AI agents with multi-agent orchestration, built-in evaluation, and flexible deployment. Model-agnostic with tight Google ecosystem integration. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/google/adk-python?style=social)
@@ -409,6 +408,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Ailoy](https://github.com/brekkylab/ailoy) - Agent SDK for Python, Node.js and Rust that runs each agent's commands and file tools inside its own Linux microVM, with optional host GPU access through Vulkan. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/brekkylab/ailoy?style=social)
 - [Extremely Autonomous Agents](https://github.com/maxkxd/extremely-autonomous-agents) - Self-hosted AI agent platform with scheduled agents, tools and human approval. ![GitHub stars](https://img.shields.io/github/stars/maxkxd/extremely-autonomous-agents?style=social)
 - [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - Local-first, open-source AI agent platform built with Rust and Tauri, with desktop automation, multi-agent workflows and permission controls; works with local or cloud LLMs. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/emreocell/Praxi-Bot?style=social)
+- [harness9](https://github.com/ZhangShenao/harness9) - Embeddable Go SDK for a tool-calling agent loop with streaming events, context cancellation, and concurrent tool execution, also shipped as an HTTP/SSE server and a macOS desktop app. ![GitHub stars](https://img.shields.io/github/stars/ZhangShenao/harness9?style=social)
 
 #### Multi-Agent Orchestration
 
@@ -752,6 +752,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [VidXP](https://github.com/grayhatdevelopers/vidxp) - Local-first multimodal video indexing and semantic search toolkit with transcript extraction, embeddings, scene-aware search. Can be used as a CLI, API and MCP. ![GitHub stars](https://img.shields.io/github/stars/grayhatdevelopers/vidxp?style=social)
 - [CocoIndex](https://github.com/cocoindex-io/cocoindex) - Incremental data transformation engine for AI pipelines with built-in chunking, embedding, and source connectors that recomputes only the inputs that changed. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/cocoindex-io/cocoindex?style=social)
 - [ApeRAG](https://github.com/apecloud/ApeRAG) - Self-hosted Apache-2.0 GraphRAG and hybrid retrieval knowledge base (open-source core of [ApeMind](https://apemind.ai/)) combining vector, full-text, entity-normalized knowledge graph, summary, and vision indexing with MinerU document parsing and a built-in MCP server. ![GitHub stars](https://img.shields.io/github/stars/apecloud/ApeRAG?style=social)
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Document parser using vision models to extract Markdown, tables and schema-typed fields with page and bounding-box citations. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/arpitpatel25/ReadAnyDoc?style=social)
 
 #### Knowledge Graphs for RAG
 
@@ -1362,7 +1363,6 @@ Good entries should have a clear reason to exist. They should help people build,
 
 #### Desktop & Mobile AI Apps
 
-- [InvoiceFlowAI](https://github.com/EthanYoQ/Invoice-Downloader) - Open-source Windows/macOS desktop app that collects emailed PDF/OFD/XML invoices, uses OCR with human review, and exports Excel summaries; optional model providers support extraction. ![GitHub stars](https://img.shields.io/github/stars/EthanYoQ/Invoice-Downloader?style=social)
 - [AI Language Partner](https://github.com/duct-tape2/ai-language-partner) - Local-first Expo and FastAPI Japanese practice app for Korean speakers that uses Whisper-compatible STT, local TTS, and embedding-based dialogue matching without a runtime LLM. ![GitHub stars](https://img.shields.io/github/stars/duct-tape2/ai-language-partner?style=social)
 - [Jan](https://github.com/janhq/jan) - Local-first AI app framework. ![GitHub stars](https://img.shields.io/github/stars/janhq/jan?style=social)
 - [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - AI productivity studio with smart chat, autonomous agents, and 300+ assistants. Unified access to frontier LLMs. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/CherryHQ/cherry-studio?style=social)
@@ -1508,6 +1508,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [jev-use](https://github.com/shitianfang/jev-use) - Claude Code, Codex and pi plugin that routes agent-loop steps needing no text output to a typed judgment model, returning anything it should not decide to the LLM. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/shitianfang/jev-use?style=social)
 - [Cockney](https://github.com/Kadajett/cockney) - Skill, Claude Code plugin and install script for omp, Claude Code and Codex that makes coding agents reply tersely in a Cockney voice and make the smallest correct change, with plain-English warnings for risky actions. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Kadajett/cockney?style=social)
 - [motion-skills](https://github.com/iart-ai/motion-skills) - Coding-agent skill packs and local preview studio (`npx iart-motion`) that help Claude Code, Codex, Cursor, and similar agents write, render, and verify programmatic motion graphics, data animations, and explainer videos with Remotion, GSAP, and code-drawn canvas animation. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/iart-ai/motion-skills?style=social)
+- [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - Rust desktop, web and mobile workspace for OpenCode with multi-project sessions, Git worktrees, scheduled missions and remote access. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/NeuralNomadsAI/CodeNomad?style=social)
 
 #### UI Components & Chat Libraries
 
@@ -1650,6 +1651,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Best of Open-Source AI](https://github.com/archestack/best-of-ai) - Ranked list of open-source AI apps, agents, model servers and infrastructure tools, each scored from public GitHub data with written strengths and weaknesses and refreshed twice a day. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/archestack/best-of-ai?style=social)
 - [Awesome AI Agents](https://github.com/ianwieds/awesome-ai-agents) - Curated list of AI agent frameworks, coding agents, browser agents, tools, platforms and research. ![GitHub stars](https://img.shields.io/github/stars/ianwieds/awesome-ai-agents?style=social)
 - [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) - Continuously verified dataset of free-tier and trial-credit LLM API offers from 60+ providers, each entry dated and sourced, with a no-auth JSON API, CSV and llms.txt. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/pacocartones/free-llm-api-hub?style=social)
+- [Awesome AI Papers](https://github.com/zhaoyang97/awesome-papers) - Bilingual (English and Chinese) deep-reading notes for 131 AI papers across five eras, covering historical context, method breakdowns, failed baselines, idea lineage, and modern perspectives. CC BY-NC 4.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/zhaoyang97/awesome-papers?style=social)
 
 ---
 
