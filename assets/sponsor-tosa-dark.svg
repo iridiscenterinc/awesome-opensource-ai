@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="84" viewBox="0 0 370 84" role="img" aria-label="TrustOpenSourceAlternative — Audited OSS alternatives, zero paywall traps">
+  <title>TrustOpenSourceAlternative — Audited OSS alternatives, zero paywall traps</title>
+  <defs>
+    <linearGradient id="tosa_grad_dark" gradientUnits="userSpaceOnUse" x1="1680" y1="1862" x2="375" y2="525">
+      <stop offset="0" stop-color="#059669"/>
+      <stop offset="1" stop-color="#00DF85"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="368.5" height="82.5" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1.25"/>
+  <rect x="15" y="16" width="52" height="52" rx="10" fill="#0d261c" stroke="#1b523c" stroke-width="1"/>
+  <g transform="translate(23.39 24.39) scale(0.0172)">
+    <path fill="url(#tosa_grad_dark)" d="M 782.32 775.068 L 948.952 336.677 L 998.995 204.842 C 1007 183.978 1015.55 159.647 1024.65 139.73 C 1033.28 155.581 1047.77 197.004 1054.84 215.707 L 1107.01 353.027 C 1159.91 493.012 1215.78 635.021 1267.11 775.298 C 1312.42 774.701 1358.72 775.725 1404.13 775.818 L 1754.4 777.573 L 1887.69 777.928 C 1904.19 777.961 1922.73 779.061 1938.63 778.657 C 1930.09 786.007 1921.15 794.944 1912.57 802.645 L 1846.6 861.078 L 1583.77 1092.56 L 1483.2 1181.38 C 1464.29 1198.01 1444.72 1215.84 1425.38 1231.78 L 1643.36 1906.93 C 1611.24 1885.39 1574.74 1863.45 1541.76 1842.6 L 1327.99 1707.83 L 1258.17 1664.04 C 1245.34 1656.04 1229.78 1647.13 1217.76 1638.42 C 1213.58 1629.14 1209.19 1615.59 1205.43 1605.55 L 1178.5 1533.53 C 1146.77 1447.22 1114.35 1361.17 1081.24 1275.39 C 1107.68 1261.53 1125.6 1249.09 1142.74 1223.8 C 1164.34 1192.14 1172.35 1153.14 1164.97 1115.54 C 1149.24 1036.75 1073.62 987.001 994.948 1003.45 C 957.965 1011.47 925.701 1033.9 905.287 1065.77 C 884.638 1097.88 877.627 1136.89 885.802 1174.19 C 895.044 1216.18 919.099 1245.55 954.824 1268.16 C 958.742 1270.46 963.762 1273.61 967.753 1275.53 L 877.13 1517.39 L 849.004 1592.77 C 843.859 1606.68 837.545 1625.35 831.673 1638.66 L 701.924 1720.72 C 641.131 1761.03 577.058 1798.29 515.836 1838.19 C 480.159 1861.44 443.068 1884.63 406.654 1906.62 C 427.082 1838.98 450.751 1769.77 472.491 1702.31 L 624.153 1232.35 C 580.672 1191.89 531.252 1149.94 486.447 1110.44 L 225.46 880.484 C 188.382 847.789 145.907 812.126 110.279 778.766 C 141.179 777.11 176.521 777.79 207.727 777.742 L 348.284 777.217 L 782.32 775.068 z"/>
+    <path fill="#065F46" d="M 1117.32 1032.91 A 144 144 0 1 0 983.68 1281.09 A 144 144 0 0 1 1117.32 1032.91 Z"/>
+  </g>
+  <g transform="translate(342 18)" fill="none" stroke="#6e7681" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 10L10 2"/>
+    <path d="M4.5 2H10V7.5"/>
+  </g>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="80" y="37.5" font-size="14.5" letter-spacing="-0.2"><tspan fill="#f0f6fc" font-weight="700">TrustOpenSource</tspan><tspan fill="#9ea7b3" font-weight="500">Alternative</tspan></text>
+    <text x="80" y="56.5" fill="#8b949e" font-size="12" font-weight="400">Audited OSS alternatives, zero paywall traps</text>
+  </g>
+</svg>

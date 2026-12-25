@@ -17,4 +17,6 @@ Briefly explain what the project helps people build, study, run, evaluate, or un
 
 ---
 
-Optional: if you like the list, follow [@opensrc_ai on X](https://x.com/opensrc_ai). We share listed projects there every day. It has no effect on review.
+Optional (no effect on review):
+- Follow [@opensrc_ai on X](https://x.com/opensrc_ai), where we share listed projects every day.
+- Check your repo's OSI license and `/ee` paywall status (or get a README Trust Seal) at [TrustOpenSourceAlternative](https://trustopensourcealternative.com/#seal-generator).

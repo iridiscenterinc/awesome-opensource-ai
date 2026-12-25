@@ -1,25 +1,31 @@
 <div align="center">
 
-<img src="assets/osai.png" alt="Awesome Open Source AI" width="120" />
-
-
+<img src="assets/osai.png" alt="Awesome Open Source AI" width="108" />
 
 # Awesome Open Source AI
 
 Curated open-source artificial intelligence models, libraries, infrastructure, and developer tools.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Follow @opensrc_ai on X](https://img.shields.io/badge/Follow-%40opensrc__ai-000000?logo=x&logoColor=white)](https://x.com/opensrc_ai)
-
-<a href="https://svgdiagram.ai"><img src="assets/svgdiagram-logo.svg" alt="svgdiagram.ai" width="40" height="28" align="absmiddle"></a>&nbsp;
-<a href="https://svgdiagram.ai"><b>svgdiagram.ai</b></a> <sub>· Turn your notes into clean, editable SVG diagrams</sub>
+<p>
+  <a href="https://awesomeosai.com"><b>Website</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://x.com/opensrc_ai"><b>@opensrc_ai</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#contributing"><b>Contributing</b></a>
+</p>
 
 </div>
 
 ---
+
 <div align="center">
 
-**[Contributing](#contributing)**
+<sub>Sponsored by</sub>
+
+<p>
+  <a href="https://svgdiagram.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sponsor-svgdiagram-dark.svg"><img src="assets/sponsor-svgdiagram-light.svg" alt="svgdiagram.ai — Turn notes into clean, editable SVG diagrams" width="370" height="84"></picture></a>&nbsp;&nbsp;
+  <a href="https://trustopensourcealternative.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sponsor-tosa-dark.svg"><img src="assets/sponsor-tosa-light.svg" alt="TrustOpenSourceAlternative — Audited OSS alternatives, zero paywall traps" width="370" height="84"></picture></a>
+</p>
 
 </div>
 
@@ -234,6 +240,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [GLM-5](https://github.com/zai-org/GLM-5) - Open-source mixture-of-experts language model family optimized for long-horizon planning, agentic tasks, and coding. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/zai-org/GLM-5?style=social)
 - [Bonsai Demo](https://github.com/PrismML-Eng/Bonsai-demo) - Local runtime and model package for the Bonsai ternary reasoning model family, with GGUF and MLX support for on-device text, vision, and tool-calling workloads. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/PrismML-Eng/Bonsai-demo?style=social)
 - [Jebadiah](https://github.com/getainode/jebadiah) - Decision-model family with training code, evaluation records, and local-serving recipes for scoring typed choices, yes/no questions, and rubrics from label-token probabilities. ![GitHub stars](https://img.shields.io/github/stars/getainode/jebadiah?style=social)
+- [JevAlt](https://github.com/mertkayacs/jevalt) - Open decision-model family (Deem-4B, Karar-4B, Wähler-4B) for English, Turkish and German with training code, published evaluation records, GGUF builds and a `/v1/systemone` server that returns a probability for every option. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/mertkayacs/jevalt?style=social)
 
 #### Multimodal & Vision-Language Codebases
 
@@ -484,6 +491,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Thoth](https://github.com/SeeleAI/Thoth) - Coordinates research runs across coding agents with locked work items, experiment records and a local dashboard. ![GitHub stars](https://img.shields.io/github/stars/SeeleAI/Thoth?style=social)
 - [QM](https://github.com/yc-software/qm) - Self-hostable multiplayer agent harness for running always-on AI agents for engineering teams across Slack and the web. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/yc-software/qm?style=social)
 - [PaperOrchestra](https://github.com/google-research/paper-orchestra) - Multi-agent framework from Google Research for automated scientific research paper drafting and iterative revision. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/google-research/paper-orchestra?style=social)
+- [Mainplane](https://github.com/mainplane-ai/mainplane) - Open source agent harness and multi-machine workspace: orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mainplane-ai/mainplane?style=social)
 
 #### Agent Protocols & Standards
 
@@ -499,6 +507,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) - Open-source MCP server from Google for connecting AI agents safely to SQL and NoSQL databases with connection pooling and authentication. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/googleapis/mcp-toolbox?style=social)
 - [mcpo](https://github.com/open-webui/mcpo) - Proxy server that exposes stdio and remote MCP tool servers as standard OpenAPI HTTP endpoints. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/open-webui/mcpo?style=social)
 - [Mudroom](https://github.com/Kernel-Hunter/mudroom) - Runs coding agents on a clone of a project, in a local VM on Apple silicon Macs or in Docker or Podman containers elsewhere, so their changes can be reviewed before they are applied. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Kernel-Hunter/mudroom?style=social)
+- [MCP Swift SDK](https://github.com/modelcontextprotocol/swift-sdk) - Swift SDK for building Model Context Protocol clients and servers. MIT and Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/modelcontextprotocol/swift-sdk?style=social)
 
 #### Agent Context, Memory & Knowledge
 
@@ -768,6 +777,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [CocoIndex](https://github.com/cocoindex-io/cocoindex) - Incremental data transformation engine for AI pipelines with built-in chunking, embedding, and source connectors that recomputes only the inputs that changed. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/cocoindex-io/cocoindex?style=social)
 - [ApeRAG](https://github.com/apecloud/ApeRAG) - Self-hosted Apache-2.0 GraphRAG and hybrid retrieval knowledge base (open-source core of [ApeMind](https://apemind.ai/)) combining vector, full-text, entity-normalized knowledge graph, summary, and vision indexing with MinerU document parsing and a built-in MCP server. ![GitHub stars](https://img.shields.io/github/stars/apecloud/ApeRAG?style=social)
 - [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Document parser using vision models to extract Markdown, tables and schema-typed fields with page and bounding-box citations. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/arpitpatel25/ReadAnyDoc?style=social)
+- [ChunkHound](https://github.com/chunkhound/chunkhound) - Indexes code and provides search and research tools for coding agents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/chunkhound/chunkhound?style=social)
 
 #### Knowledge Graphs for RAG
 
@@ -862,6 +872,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [ultrafast](https://github.com/ultrafastmov/ultrafast) - GPU video engine built for AI agents to drive through its MCP server and skill: a video is a JSON document of footage, text, shapes, captions, charts and 3D that the agent checks, previews as frames and exports to MP4, WebM, ProRes or GIF. Dual MIT/Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ultrafastmov/ultrafast?style=social)
 - [MagoStudio](https://github.com/MagoStudio/MagoStudio) - Desktop AI video studio for script-to-video production with storyboards and consistent scenes, or footage transformation, using local GPU rendering. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/MagoStudio/MagoStudio?style=social)
 - [rea-video](https://github.com/JuneYaooo/rea-video) - Video analysis tool for breaking down shots and producing structured VIDEO.md reports for AI agents. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/JuneYaooo/rea-video?style=social)
+- [Every frame is code](https://github.com/kiselas/every-frame-is-code) - Agent skill and render tools with which coding agents draw films, explainers and vertical shorts in HTML/JS and export them to MP4 frame by frame, with optional voice-over and local music generation. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/kiselas/every-frame-is-code?style=social)
 
 #### Audio / Music / Voice Generation
 
@@ -1248,6 +1259,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [skrl](https://github.com/Toni-SM/skrl) - Modular reinforcement learning library implemented in PyTorch, JAX, and NVIDIA Warp with support for Gymnasium, NVIDIA Isaac Lab, MuJoCo Playground, and other environments. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Toni-SM/skrl?style=social)
 - [Finetrainers](https://github.com/huggingface/finetrainers) - Scalable and memory-optimized training of diffusion models from Hugging Face. Supports LoRA and full fine-tuning for video and image generation models. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/huggingface/finetrainers?style=social)
 - [OpenSpiel](https://github.com/google-deepmind/open_spiel) - Collection of environments and algorithms for research in general reinforcement learning and search/planning in games from Google DeepMind. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/google-deepmind/open_spiel?style=social)
+- [OhMyGame](https://github.com/WhiteTowerAI/ohmygame) - Desktop studio for creating games with AI-assisted editing and a game canvas. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/WhiteTowerAI/ohmygame?style=social)
 
 #### Finance & Quantitative AI
 
@@ -1545,6 +1557,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Cockney](https://github.com/Kadajett/cockney) - Skill, Claude Code plugin and install script for omp, Claude Code and Codex that makes coding agents reply tersely in a Cockney voice and make the smallest correct change, with plain-English warnings for risky actions. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Kadajett/cockney?style=social)
 - [motion-skills](https://github.com/iart-ai/motion-skills) - Coding-agent skill packs and local preview studio (`npx iart-motion`) that help Claude Code, Codex, Cursor, and similar agents write, render, and verify programmatic motion graphics, data animations, and explainer videos with Remotion, GSAP, and code-drawn canvas animation. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/iart-ai/motion-skills?style=social)
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - Rust desktop, web and mobile workspace for OpenCode with multi-project sessions, Git worktrees, scheduled missions and remote access. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/NeuralNomadsAI/CodeNomad?style=social)
+- [suzhe-ui](https://github.com/suzhe-ai/suzhe-ui) - Restrained dual-register web UI design skill for Claude Code and AI coding agents: one signature visual per page, tight layout hierarchy, and device-tiered motion degradation rules without visual clutter. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/suzhe-ai/suzhe-ui?style=social)
 
 #### UI Components & Chat Libraries
 
@@ -1611,6 +1624,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Fern](https://github.com/fern-api/fern) - Open-source SDK generator for REST APIs. Generate type-safe API clients in TypeScript, Python, Go, Java, and more from OpenAPI specs. Powers SDKs for companies like OpenAI, Anthropic, and Cloudflare. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/fern-api/fern?style=social)
 - [Cortex](https://github.com/cortex-docs/cortex) - Generates typed SDKs, API documentation, and MCP servers from OpenAPI, AsyncAPI, GraphQL, Protocol Buffer, OpenRPC, and Markdown sources. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/cortex-docs/cortex?style=social)
 - [Spectrum](https://github.com/photon-hq/spectrum-ts) - TypeScript framework that runs an agent over iMessage, WhatsApp Business, Telegram, Slack, and the terminal through one message loop, with hosted Spectrum Cloud or a local iMessage database. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/photon-hq/spectrum-ts?style=social)
+- [designlang](https://github.com/Manavarya09/design-extract) - Extracts website design tokens and exposes them to AI development tools through an MCP server. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Manavarya09/design-extract?style=social)
 
 #### Testing & Debugging Tools
 
@@ -1683,6 +1697,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Hugging Face Transformers Notebooks](https://github.com/huggingface/notebooks) - Run Transformers, Datasets, and more in Colab. ![GitHub stars](https://img.shields.io/github/stars/huggingface/notebooks?style=social)
 - [TensorFlow Tutorials](https://github.com/tensorflow/docs) - Official guides for beginners to advanced users. ![GitHub stars](https://img.shields.io/github/stars/tensorflow/docs?style=social)
 - [AI Engineer Portfolio Projects](https://github.com/landedjobs/ai-engineer-portfolio-projects) - 85 buildable AI engineering project briefs grouped by theme (RAG, agents, evals, fine-tuning, multimodal), each with difficulty, skills shown, and reference resources. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/landedjobs/ai-engineer-portfolio-projects?style=social)
+- [A2A Samples](https://github.com/a2aproject/a2a-samples) - Runnable examples of agents and clients using the Agent2Agent protocol. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/a2aproject/a2a-samples?style=social)
 
 #### Curated Resource Lists
 
@@ -1694,6 +1709,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Awesome AI Agents](https://github.com/ianwieds/awesome-ai-agents) - Curated list of AI agent frameworks, coding agents, browser agents, tools, platforms and research. ![GitHub stars](https://img.shields.io/github/stars/ianwieds/awesome-ai-agents?style=social)
 - [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) - Continuously verified dataset of free-tier and trial-credit LLM API offers from 60+ providers, each entry dated and sourced, with a no-auth JSON API, CSV and llms.txt. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/pacocartones/free-llm-api-hub?style=social)
 - [Awesome AI Papers](https://github.com/zhaoyang97/awesome-papers) - Bilingual (English and Chinese) deep-reading notes for 131 AI papers across five eras, covering historical context, method breakdowns, failed baselines, idea lineage, and modern perspectives. CC BY-NC 4.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/zhaoyang97/awesome-papers?style=social)
+- [Best MCP Servers](https://github.com/bestmcpservers/best-mcp-servers) - Curated directory of Model Context Protocol (MCP) servers organized by category, with a searchable web catalog. CC0-1.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/bestmcpservers/best-mcp-servers?style=social)
 
 ---
 
