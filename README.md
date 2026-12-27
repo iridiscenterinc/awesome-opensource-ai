@@ -658,6 +658,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [LobbyStack](https://github.com/lobbystack/lobbystack) - Self-hostable AI receptionist that answers business phone calls on OpenAI GPT-Live, books appointments in Google Calendar, Cal.com or Calendly, transfers urgent calls, and exposes an MCP server. MIT license. ![GitHub stars](https://img.shields.io/github/stars/lobbystack/lobbystack?style=social)
 - [NVIDIA NOCA](https://github.com/NVIDIA/NOCA) - Open computer-use agent and CLI from NVIDIA for running desktop, browser, and terminal workflows on isolated target machines. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NOCA?style=social)
 - [Stagehand](https://github.com/browserbase/stagehand) - SDK for building browser agents that extract data and interact with websites through natural-language actions, with TypeScript, Python, and Go support. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/browserbase/stagehand?style=social)
+- [Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous red-team agent with a terminal CLI and Docker Compose deployment. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/BitterSecurity/Decepticon?style=social)
 
 #### Agent Memory & State
 
@@ -878,6 +879,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [MagoStudio](https://github.com/MagoStudio/MagoStudio) - Desktop AI video studio for script-to-video production with storyboards and consistent scenes, or footage transformation, using local GPU rendering. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/MagoStudio/MagoStudio?style=social)
 - [rea-video](https://github.com/JuneYaooo/rea-video) - Video analysis tool for breaking down shots and producing structured VIDEO.md reports for AI agents. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/JuneYaooo/rea-video?style=social)
 - [Every frame is code](https://github.com/kiselas/every-frame-is-code) - Agent skill and render tools with which coding agents draw films, explainers and vertical shorts in HTML/JS and export them to MP4 frame by frame, with optional voice-over and local music generation. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/kiselas/every-frame-is-code?style=social)
+- [ViralMint](https://github.com/openclaw-easy/ViralMint) - Desktop app that cuts long videos into captioned shorts with local faster-whisper transcription, builds narrated videos from a script, and exposes its tools to coding agents over MCP. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/openclaw-easy/ViralMint?style=social)
 
 #### Audio / Music / Voice Generation
 
@@ -1093,6 +1095,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Argus](https://github.com/karmendra8386/argus) - OpenAI-compatible Python gateway that enforces security policy on every LLM call — blocking secrets, redacting PII, and flagging prompt injection — with YAML policy profiles and an audit log of every decision. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/karmendra8386/argus?style=social)
 - [Tracekit](https://github.com/Cygnux-Labs/Tracekit) - Out-of-process signer for AI agents that decides each tool call before it runs (allow, deny, or hold it for a person to approve) and signs every call into a hash-chained record that anyone can verify offline. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Cygnux-Labs/Tracekit?style=social)
 - [Agent Network Access Probe](https://github.com/trustabl/agent-network-access-probe) - Runs agent tools in an OpenShell or Docker sandbox, records the network destinations they reach, and drafts a least-privilege network policy from that evidence. ![GitHub stars](https://img.shields.io/github/stars/trustabl/agent-network-access-probe?style=social)
+
+- [Monty](https://github.com/pydantic/monty) - Rust-based Python sandbox for running AI-generated code with controlled access to external functions. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/pydantic/monty?style=social)
 
 ---
 
@@ -1382,6 +1386,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Hivekeep](https://github.com/MarlBurroW/hivekeep) - Self-hosted platform to run a team of specialized AI agents with persistent memory and a web UI. Agents collaborate and build their own tools, mini-apps and plugins, and are reachable over Telegram, Slack, Discord and Matrix. Single container (Bun + SQLite). MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/MarlBurroW/hivekeep?style=social)
 - [Notchi](https://github.com/cyrus-cai/notchi) - Mac menu-bar AI assistant with chat, web search, reminders and local conversation history, using a chosen model provider. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/cyrus-cai/notchi?style=social)
 - [Nod](https://github.com/n8n-io/nod) - Open-source local personal AI agent from n8n with its own computer environment, tool access, and human-in-the-loop approval before acting. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/n8n-io/nod?style=social)
+- [Open Skydive](https://github.com/Anil-matcha/open-skydive) - Voice and screen agent that controls desktop input using local or hosted models. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Anil-matcha/open-skydive?style=social)
 
 #### Full Self-hosted AI Platforms
 
@@ -1457,6 +1462,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [LearnHarness](https://github.com/amosblomqvist/learnharness) - Learning assistant that uses agents to plan lessons, adapt practice, and maintain a local knowledge graph. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/amosblomqvist/learnharness?style=social)
 - [Koharu](https://github.com/koharu-rs/koharu) - Manga translation application combining detection, OCR, inpainting, and language models. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/koharu-rs/koharu?style=social)
 - [Buddy](https://github.com/ghorbelhamdi/buddy-android) - Android app that runs AI agents with phone interaction tools through a local MCP server. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ghorbelhamdi/buddy-android?style=social)
+- [Agent HUD](https://github.com/jazzenchen/agent-hud-open) - Workbench for monitoring coding agent sessions, usage, and permission requests across devices. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/jazzenchen/agent-hud-open?style=social)
 
 #### Agent & Voice Infrastructure
 
@@ -1492,6 +1498,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Volt](https://github.com/LeulAria/volt) - AI code editor built on VS Code (Code - OSS) that runs Claude Code, Codex, OpenCode and Kimi over ACP, with hunk-level keep/undo of agent edits and a Git checkpoint every turn. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/LeulAria/volt?style=social)
 - [Vibld](https://github.com/vibld/vibld) - Open-source AI app builder that turns a plain-English description into a React, TypeScript, and Vite repo you can self-host or publish to GitHub, Cloudflare, or Docker. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/vibld/vibld?style=social)
 - [Codeman](https://github.com/Ark0N/Codeman) - Self-hosted dashboard for coding-agent CLIs in persistent tmux sessions, with browser-based terminals, input alerts and optional project containers. ![GitHub stars](https://img.shields.io/github/stars/Ark0N/Codeman?style=social)
+- [Lody](https://github.com/LodyAI/Lody) - Workspace for running and sharing coding agent sessions across machines and devices. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/LodyAI/Lody?style=social)
 
 #### AI Coding Assistants (open-source)
 
