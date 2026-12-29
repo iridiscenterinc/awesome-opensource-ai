@@ -181,10 +181,11 @@ def ask_body(login: str) -> str:
             MARKER,
             f"Thanks for the submission, @{login}!",
             "",
-            "It looks like you haven't starred this repository yet. A star is "
-            "required before a listing PR enters the review queue — it's the "
-            "one thing we ask in return for listing your project, and it helps "
-            "more developers discover the list (and the projects on it).",
+            "It looks like you haven't starred this repository yet. Starring "
+            "is a lightweight gate for listing PRs to enter our automated "
+            "review queue — inclusion itself is always judged strictly on "
+            "merit and the eligibility requirements in `CONTRIBUTING.md`, and "
+            "stars help more developers discover the list (and the projects on it).",
             "",
             f"You can star it at the top of https://github.com/{REPO}, or from a terminal:",
             "",
@@ -193,9 +194,10 @@ def ask_body(login: str) -> str:
             "```",
             "",
             f"Once you do, the `{LABEL}` label will be removed automatically "
-            "and your PR will enter the next review pass. If you already "
-            "starred and this bot missed it, leave a comment and a maintainer "
-            "will sort it out.",
+            "and your PR will enter the next automated review pass. If you "
+            "already starred and this bot missed it — or if you'd prefer "
+            "manual maintainer review without starring — leave a comment and "
+            "a maintainer will sort it out.",
         ]
     )
 

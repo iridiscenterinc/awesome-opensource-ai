@@ -548,6 +548,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted shared memory, document search, and code intelligence for AI agents, with symbol lookup, caller queries, change impact, and memories linked to code. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ClickHouse/loom?style=social)
 - [Repowise](https://github.com/repowise-dev/repowise) - Codebase index for coding agents that surfaces callers, tests, git history, performance data, and errors without opening full files. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/repowise-dev/repowise?style=social)
 - [Knolo](https://github.com/HiveForensics-AI/knolo-core) - Local-first framework for packing verifiable, digest-pinned Knowledge Images that AI agents mount and share over MCP without a vector database. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/HiveForensics-AI/knolo-core?style=social)
+- [PowerContext](https://github.com/oceanbase/powercontext) - Context and memory service for AI agents with shared scopes, source traceability, and MCP integration. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/oceanbase/powercontext?style=social)
+- [GBrain](https://github.com/garrytan/gbrain) - Shared agent memory that indexes Markdown notes for keyword and knowledge graph retrieval through a CLI and MCP. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/garrytan/gbrain?style=social)
 
 #### Autonomous Coding Agents
 
@@ -661,6 +663,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [NVIDIA NOCA](https://github.com/NVIDIA/NOCA) - Open computer-use agent and CLI from NVIDIA for running desktop, browser, and terminal workflows on isolated target machines. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/NVIDIA/NOCA?style=social)
 - [Stagehand](https://github.com/browserbase/stagehand) - SDK for building browser agents that extract data and interact with websites through natural-language actions, with TypeScript, Python, and Go support. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/browserbase/stagehand?style=social)
 - [Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous red-team agent with a terminal CLI and Docker Compose deployment. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/BitterSecurity/Decepticon?style=social)
+- [Feynman](https://github.com/Companion-Inc/feynman) - Research agent CLI for literature reviews, source comparison, paper analysis, and experiments. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Companion-Inc/feynman?style=social)
 
 #### Agent Memory & State
 
@@ -1469,6 +1472,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Koharu](https://github.com/koharu-rs/koharu) - Manga translation application combining detection, OCR, inpainting, and language models. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/koharu-rs/koharu?style=social)
 - [Buddy](https://github.com/ghorbelhamdi/buddy-android) - Android app that runs AI agents with phone interaction tools through a local MCP server. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ghorbelhamdi/buddy-android?style=social)
 - [Agent HUD](https://github.com/jazzenchen/agent-hud-open) - Workbench for monitoring coding agent sessions, usage, and permission requests across devices. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/jazzenchen/agent-hud-open?style=social)
+- [Tingo](https://github.com/tancheng33/tingo) - Desktop app for local Chinese meeting transcription, speaker diarization and timestamped minutes with Ollama on macOS and Windows. ![GitHub stars](https://img.shields.io/github/stars/tancheng33/tingo?style=social)
 
 #### Agent & Voice Infrastructure
 
@@ -1476,6 +1480,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [LiveKit Agents](https://github.com/livekit/agents) - Framework for building realtime voice AI agents with WebRTC transport, STT-LLM-TTS pipelines, and production-grade orchestration. Used by Salesforce Agentforce and Tesla. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/livekit/agents?style=social)
 - [Pipecat](https://github.com/pipecat-ai/pipecat) - Open-source framework for voice and multimodal conversational AI. Build real-time voice agents with support for speech-to-text, LLMs, text-to-speech, and live video. BSD-2-Clause licensed. ![GitHub stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=social)
 - [AI Native Call Center](https://github.com/rasonyang/ai-native-callcenter) - Self-hosted API-first AI call center built on FreeSWITCH and SIP trunks with realtime voice models and live human handoff. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/rasonyang/ai-native-callcenter?style=social)
+
+- [Lusor](https://github.com/lusor-ai/lusor) - CLI and SDK for AI agents to interact with Android and iOS devices. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/lusor-ai/lusor?style=social)
 
 ---
 
@@ -1648,6 +1654,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Cortex](https://github.com/cortex-docs/cortex) - Generates typed SDKs, API documentation, and MCP servers from OpenAPI, AsyncAPI, GraphQL, Protocol Buffer, OpenRPC, and Markdown sources. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/cortex-docs/cortex?style=social)
 - [Spectrum](https://github.com/photon-hq/spectrum-ts) - TypeScript framework that runs an agent over iMessage, WhatsApp Business, Telegram, Slack, and the terminal through one message loop, with hosted Spectrum Cloud or a local iMessage database. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/photon-hq/spectrum-ts?style=social)
 - [designlang](https://github.com/Manavarya09/design-extract) - Extracts website design tokens and exposes them to AI development tools through an MCP server. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Manavarya09/design-extract?style=social)
+- [Reverse API Engineer](https://github.com/kalil0321/reverse-api-engineer) - Agent-assisted tool that captures website requests and generates typed API clients. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/kalil0321/reverse-api-engineer?style=social)
 
 #### Testing & Debugging Tools
 
