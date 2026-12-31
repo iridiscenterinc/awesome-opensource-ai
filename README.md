@@ -497,6 +497,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Codex on Crack](https://github.com/ethanplusai/codex-on-crack) - Coordinates Codex and Claude Code sessions across projects with a panel for tracking activity and replies. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ethanplusai/codex-on-crack?style=social)
 - [MyAgents](https://github.com/hAcKlyc/MyAgents) - Local-first desktop agent workbench with multiple AI runtimes, session handoff, scheduled tasks, MCP tools and optional multi-device delegation. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/hAcKlyc/MyAgents?style=social)
 - [Offdesk](https://github.com/zalify/offdesk) - Self-hosted platform for running teams of AI agents across computers with task handoffs and persistent agent state. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/zalify/offdesk?style=social)
+- [Antumi](https://github.com/flyhero/antumi) - Multi-agent workspace for running coding agents in parallel and reviewing their work. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/flyhero/antumi?style=social)
+- [LoopForge](https://github.com/Tencent/LoopForge) - Self-hosted platform for coordinating coding agents in sandboxed workflows with scripts and human approval gates. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Tencent/LoopForge?style=social)
 
 #### Agent Protocols & Standards
 
@@ -605,6 +607,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Olivares AI](https://github.com/olivaresai/olivares) - Self-hosted Linux server that runs Claude Code, Codex, OpenCode and other coding agents for several people from a browser, with cloud or local models, approvals and a signed audit record. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/olivaresai/olivares?style=social)
 - [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) - Coding agent harness with terminal and headless interfaces, SDKs, and support for multiple model providers. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/MiniMax-AI/minimax-code?style=social)
 - [CodexHost](https://github.com/BytePioneer-AI/codex-host) - Desktop interface for coordinating coding agents across sessions and machines. LGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/BytePioneer-AI/codex-host?style=social)
+- [Localix CLI](https://github.com/localixai/localix-cli) - Coding agent for the terminal, editors and CI in one Rust binary with no background daemon, working with cloud or local models (Ollama, LM Studio, llama-server) and running commands in a sandbox. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/localixai/localix-cli?style=social)
 
 #### Prompt Engineering & Structured Outputs
 
@@ -667,6 +670,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Stagehand](https://github.com/browserbase/stagehand) - SDK for building browser agents that extract data and interact with websites through natural-language actions, with TypeScript, Python, and Go support. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/browserbase/stagehand?style=social)
 - [Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous red-team agent with a terminal CLI and Docker Compose deployment. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/BitterSecurity/Decepticon?style=social)
 - [Feynman](https://github.com/Companion-Inc/feynman) - Research agent CLI for literature reviews, source comparison, paper analysis, and experiments. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Companion-Inc/feynman?style=social)
+- [SaturnCAD](https://github.com/Haruhi764/SaturnCAD-Skill) - Codex skill and Python tools for editable 2D CAD drafting and drawing validation. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Haruhi764/SaturnCAD-Skill?style=social)
 
 #### Agent Memory & State
 
@@ -1093,6 +1097,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [gputaskman](https://github.com/shanselman/gputaskman) - Cross-platform GPU task manager showing per-process VRAM, utilization, and local LLM KV-cache metrics across NVIDIA, AMD, and Intel GPUs. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/shanselman/gputaskman?style=social)
 - [Token Monitor](https://github.com/Javis603/token-monitor) - Local-first desktop app with multi-device sync for tracking token usage, costs, rate limits, and sessions across 59+ AI coding tools. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Javis603/token-monitor?style=social)
 - [traceroot](https://github.com/traceroot-ai/traceroot) - Self-hostable platform that traces AI agent runs, flags failed production runs with detectors, groups them into signals with suggested fixes, and checks changes with offline evals on datasets. Apache 2.0 licensed, except directories named `ee`. ![GitHub stars](https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social)
+- [LangWatch](https://github.com/langwatch/langwatch) - Open-source platform for tracing, evaluating, and testing LLM applications and AI agents, based on OpenTelemetry, with Python and TypeScript SDKs. ![GitHub stars](https://img.shields.io/github/stars/langwatch/langwatch?style=social)
 
 #### Guardrails & Safety Tools
 
@@ -1400,6 +1405,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Notchi](https://github.com/cyrus-cai/notchi) - Mac menu-bar AI assistant with chat, web search, reminders and local conversation history, using a chosen model provider. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/cyrus-cai/notchi?style=social)
 - [Nod](https://github.com/n8n-io/nod) - Open-source local personal AI agent from n8n with its own computer environment, tool access, and human-in-the-loop approval before acting. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/n8n-io/nod?style=social)
 - [Open Skydive](https://github.com/Anil-matcha/open-skydive) - Voice and screen agent that controls desktop input using local or hosted models. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Anil-matcha/open-skydive?style=social)
+- [hi harness](https://github.com/hi-harness/hi-harness) - Personal agent application that adds persistent memory, goal tracking, and scheduled follow-ups to supported agent runtimes. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/hi-harness/hi-harness?style=social)
 
 #### Full Self-hosted AI Platforms
 
@@ -1478,6 +1484,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Buddy](https://github.com/ghorbelhamdi/buddy-android) - Android app that runs AI agents with phone interaction tools through a local MCP server. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ghorbelhamdi/buddy-android?style=social)
 - [Agent HUD](https://github.com/jazzenchen/agent-hud-open) - Workbench for monitoring coding agent sessions, usage, and permission requests across devices. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/jazzenchen/agent-hud-open?style=social)
 - [Tingo](https://github.com/tancheng33/tingo) - Desktop app for local Chinese meeting transcription, speaker diarization and timestamped minutes with Ollama on macOS and Windows. ![GitHub stars](https://img.shields.io/github/stars/tancheng33/tingo?style=social)
+- [Koru](https://github.com/koruworks/mono) - Desktop workspace for notes, docs, tasks and AI bots that run on your own Claude Code, Codex, Antigravity, Grok Build or Muse Code subscription, with approvals you set; bots run on Windows and Apple-silicon Macs. MPL-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/koruworks/mono?style=social)
 
 #### Agent & Voice Infrastructure
 
@@ -1649,6 +1656,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [CLI Printing Press](https://github.com/mvanhorn/cli-printing-press) - Generates agent-first Go CLIs, Claude Code/Codex skills, and MCP servers from API documentation, OpenAPI specs, or captured web traffic, with local SQLite sync and offline search. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mvanhorn/cli-printing-press?style=social)
 - [skills](https://github.com/vercel-labs/skills) - Open-source CLI (`npx skills`) for discovering, installing, and managing reusable agent skills across coding agents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/vercel-labs/skills?style=social)
 - [anotifier](https://github.com/DevinoSolutions/anotifier-for-claude-codex-cursor) - Zero-dependency Node.js CLI that sends desktop toasts, ntfy phone push and webhook notifications when Claude Code, Codex CLI, Cursor or Gemini CLI finishes a task, and when Claude Code, Codex CLI or Gemini CLI needs input. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/DevinoSolutions/anotifier-for-claude-codex-cursor?style=social)
+- [skillshare](https://github.com/runkids/skillshare) - CLI for synchronizing skills, agents, MCP connections, and hooks across AI coding tools. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/runkids/skillshare?style=social)
 
 #### SDKs & API Development Tools
 
@@ -1694,6 +1702,7 @@ Good entries should have a clear reason to exist. They should help people build,
 #### Communities, Forums & Newsletters
 
 - [Hugging Face Discussions](https://discuss.huggingface.co) - Largest open AI forum.
+- [The Late Edition](https://lidnight.app/en/intel/) - Source-linked AI coding CLI, model API, rate-limit, pricing, and deprecation tracker updated every 6 hours with RSS, OPML, Markdown, and llms.txt feeds.
 
 #### Educational Resources & Courses
 
